@@ -1,0 +1,21 @@
+{
+  "name": "Synergy — Sacred Geometry Studio",
+  "short_name": "Synergy",
+  "description": "A precise, luminous studio for constructing, studying, and sharing sacred geometry.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d0b13",
+  "theme_color": "#100d19",
+  "categories": ["design", "education", "productivity"],
+  "icons": [
+    {
+      "src": "synergy-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

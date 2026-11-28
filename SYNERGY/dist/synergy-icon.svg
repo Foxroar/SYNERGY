@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="70%">
+      <stop offset="0" stop-color="#201a2c"/>
+      <stop offset="1" stop-color="#0d0b13"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(256 256) scale(7.1) translate(-32 -32)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="28" stroke="#f6d58a" stroke-width=".8" opacity=".9"/>
+    <g stroke="#f6d58a" stroke-width=".72" opacity=".78">
+      <ellipse cx="32" cy="21" rx="10.5" ry="22.5"/>
+      <ellipse cx="32" cy="21" rx="10.5" ry="22.5" transform="rotate(45 32 32)"/>
+      <ellipse cx="32" cy="21" rx="10.5" ry="22.5" transform="rotate(90 32 32)"/>
+      <ellipse cx="32" cy="21" rx="10.5" ry="22.5" transform="rotate(135 32 32)"/>
+    </g>
+    <path d="M32 7 49.7 14.3 57 32 49.7 49.7 32 57 14.3 49.7 7 32 14.3 14.3ZM32 7l17.7 42.7L7 32l42.7-17.7L32 57 14.3 14.3 57 32 14.3 49.7Z" stroke="#bfa7ff" stroke-width=".54" opacity=".85"/>
+    <circle cx="32" cy="32" r="6.2" fill="#13101b" stroke="#9fffd7" stroke-width=".9" filter="url(#glow)"/>
+    <path d="m32 24.8 2.15 5.05L39.2 32l-5.05 2.15L32 39.2l-2.15-5.05L24.8 32l5.05-2.15Z" fill="#9fffd7" filter="url(#glow)"/>
+  </g>
+</svg>
